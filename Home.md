@@ -4,9 +4,7 @@ To be used as a repository for general, open access information. This ranges fro
 
 ## [Knowledge bank](Knowledge-bank)
 
-## Set up guides
-
-* [mumax3 set up and use](mumax3-setup)
+## [Set up guides](Setup-guides)
 
 ## [Upcoming events](upcoming-events)
 
