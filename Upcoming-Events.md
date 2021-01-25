@@ -1,3 +1,5 @@
+[Home](home)
+
 Upcoming events or important dates. 
 
 ## Upcoming
