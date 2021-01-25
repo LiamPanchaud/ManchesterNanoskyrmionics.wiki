@@ -6,5 +6,5 @@ mumax3 is a GPU-accelerated micromagnetic simulation program developed at the Dy
 
 ### [Mumax3 use on CSF3](http://ri.itservices.manchester.ac.uk/csf3/software/applications/mumax/)
 
-### [Mumax3 github](https://mumax.github.io/)
+### [Mumax3 webpage with examples and API documentation](https://mumax.github.io/)
 
