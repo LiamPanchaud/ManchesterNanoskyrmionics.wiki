@@ -10,3 +10,5 @@ To be used as a repository for general, open access information. This ranges fro
 
 ## [Skyrmionics team webpage](https://skyrmionics.org/)
 
+[Highlighted Research Publications](https://skyrmionics.org/publicationsselected/)
+
