@@ -1,10 +1,10 @@
 [Home](home) > [Setup guides](Setup-guides)
 
-## Nanomagnetic simulation 
+## Micromagnetic simulation 
 
 mumax3 is a GPU-accelerated micromagnetic simulation program developed at the DyNaMat group of Prof. Van Waeyenberge at Ghent University. The code is written and maintained by Arne Vansteenkiste.  
 
-Mumax3 uses a scripting language that is essentially a subset of [Golang](https://golang.org/). Scripts are saved in `.mx3` format and run using the `mumax3` executable. Space-dependent output is stored in the [OOMMF](https://math.nist.gov/oommf/)-compatible `.ovf` format, and mumax features utilities for converting these data via `mumax3-convert`. 
+Mumax3 uses a scripting language that is essentially a subset of [Golang](https://golang.org/). Scripts are saved in `.mx3` format and run using the `mumax3` executable. Space-dependent output is stored in the [OOMMF](https://math.nist.gov/oommf/)-compatible `.ovf` format, and mumax3 features utilities for converting these data via `mumax3-convert`. 
 
 ## Exmaple (taken from the Mumax3 webpage) 
 
@@ -29,9 +29,12 @@ B_ext = vector(-24.6E-3, 4.3E-3, 0)
 run(1e-9)
 ```
 
-It is run using `mumax3 script_name.mx3` and outputs to a file `script_name.out` which contains the `.ovf` files and the table of magnetisation in each axis over time. To convert `.ovf` files to png files, use `mumax3-convert -png *.ovf`. These can then be stitched into a video using [ffmpeg](https://ffmpeg.org/) or a similar tool.
+It is run using `mumax3 script_name.mx3` and outputs to a file `script_name.out` which contains the `.ovf` files and the table of magnetisation in each axis over time. To convert `.ovf` files to png files, use `mumax3-convert -png *.ovf`. These can then be stitched into a video using [ffmpeg](https://ffmpeg.org/) or a similar tool. Space-dependent magnetisation vectors can be visualised via some other tools including [mumax-view](https://github.com/JeroenMulkers/mumax-view), [Muview2](https://grahamrow.github.io/Muview2/), and [ParaView](www.paraview.org).
 
-### [Mumax3 use on CSF3](http://ri.itservices.manchester.ac.uk/csf3/software/applications/mumax/)
+### [Mumax3 use on High Performance Computing cluster](http://ri.itservices.manchester.ac.uk/csf3/software/applications/mumax/) (UoM users only)
 
-### [Mumax3 webpage with examples and API documentation](https://mumax.github.io/)
+### [Mumax3 webpage with installation, examples, and API documentation](https://mumax.github.io/)
 
+### [Google group of Mumax3](https://groups.google.com/g/mumax2)
+
+### [Mumax3 workshop](https://mumax.ugent.be/mumax3-workshop/)
