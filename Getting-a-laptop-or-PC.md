@@ -14,7 +14,7 @@ You should also read the [IT Services webpage for this step](https://www.itservi
 4. You supervisor will then fill out Section 2 and forward it on to the Faculty PGR Office (in this case EPSGradEd@manchester.ac.uk) 
 5. The PGR Office fills out Section 4 and returns the form to you. 
 6. Submit the form as part of a [request for a partially/fully funded laptop.](https://manchester.saasiteu.com/Modules/SelfService/#serviceCatalog/request/25F6E22A28E54A5FA1CE4256CFA9BB3F)
-7. Await IT service's reply and set up instruction. 
+7. Await IT Services' reply and set up instruction. 
 
 ## Things to consider
 
