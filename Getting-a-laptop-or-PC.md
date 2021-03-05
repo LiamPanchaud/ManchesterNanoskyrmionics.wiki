@@ -23,6 +23,8 @@ In this group, most of us require high-end systems to run GPU-accelerated simula
 ## Troubleshooting
 
 If you are confused about your requirements, the #1 place to check is your supervisor and the other members of the Skyrmionics team, since they'll have a better idea of the types of tools you might be using in the future.  
+  
 If something remains unclear about the procedure, [ACSO](mailto:compsci-acso@manchester.ac.uk) is a good place for advice on all things PhD-related.  
+  
 If you need more direct technical assistance, access the [IT Services Support Portal](https://manchester.saasiteu.com/Modules/SelfService/#home)  
 
