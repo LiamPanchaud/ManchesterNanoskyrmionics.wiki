@@ -19,3 +19,10 @@ You should also read the [IT Services webpage for this step](https://www.itservi
 ## Things to consider
 
 In this group, most of us require high-end systems to run GPU-accelerated simulation software (such as [mumax3](mumax3)). If this is the case, a high spec desktop or laptop may be of use, but consider also that we have access to the [CSF](CSF) high performance cumputer resources and NEST's own high end desktop workstations. Think about your requirements (how frequently you need to run simulation software, the hardware requirements, and the cost of a new GPU, for example). It is of course always worth talking to your supervisor for guidance on this issue as they will likely have a better idea on what you may need. 
+
+## Troubleshooting
+
+If you are confused about your requirements, the #1 place to check is your supervisor and the other members of the Skyrmionics team, since they'll have a better idea of the types of tools you might be using in the future.  
+If something remains unclear about the procedure, [ACSO](mailto:compsci-acso@manchester.ac.uk) is a good place for advice on all things PhD-related.  
+If you need more direct technical assistance, access the [IT Services Support Portal](https://manchester.saasiteu.com/Modules/SelfService/#home)  
+
